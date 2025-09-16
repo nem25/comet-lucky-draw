@@ -1,4 +1,4 @@
-# 🪐 Comet Lucky Draw
+# ☄️ Comet Lucky Draw
 
 A space-themed lucky draw application where participants' mobile numbers are assigned to animated planets orbiting in a cosmic arena. Select any planet to reveal the winner!
 
